@@ -1,0 +1,1 @@
+RespiRate is designed to use raw ECG data from [MC10's](https://www.mc10inc.com/) BioStampRC ®️ sensors, however data from any source can be used as long as it is in the correct format.
